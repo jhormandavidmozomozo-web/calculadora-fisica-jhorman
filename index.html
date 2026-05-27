@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Magnitudes Físicas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Calculadora de Magnitudes Físicas</h1>
+    <h2>Nombre Completo: Jhorman David Mozo</h2>
+
+    <div class="contenedor">
+
+        <div class="card">
+            <h3>1. Fuerza (F = m × a)</h3>
+            <input type="number" id="m1" placeholder="Masa">
+            <input type="number" id="a1" placeholder="Aceleración">
+            <button onclick="fuerza()">Calcular</button>
+            <p id="r1"></p>
+        </div>
+
+        <div class="card">
+            <h3>2. Velocidad (V = d/t)</h3>
+            <input type="number" id="d2" placeholder="Distancia">
+            <input type="number" id="t2" placeholder="Tiempo">
+            <button onclick="velocidad()">Calcular</button>
+            <p id="r2"></p>
+        </div>
+
+        <div class="card">
+            <h3>3. Aceleración (a = Δv/t)</h3>
+            <input type="number" id="v3" placeholder="Cambio velocidad">
+            <input type="number" id="t3" placeholder="Tiempo">
+            <button onclick="aceleracion()">Calcular</button>
+            <p id="r3"></p>
+        </div>
+
+        <div class="card">
+            <h3>4. Trabajo (T = F × d)</h3>
+            <input type="number" id="f4" placeholder="Fuerza">
+            <input type="number" id="d4" placeholder="Distancia">
+            <button onclick="trabajo()">Calcular</button>
+            <p id="r4"></p>
+        </div>
+
+        <div class="card">
+            <h3>5. Potencia (P = T/t)</h3>
+            <input type="number" id="tr5" placeholder="Trabajo">
+            <input type="number" id="ti5" placeholder="Tiempo">
+            <button onclick="potencia()">Calcular</button>
+            <p id="r5"></p>
+        </div>
+
+        <div class="card">
+            <h3>6. Densidad (D = m/V)</h3>
+            <input type="number" id="m6" placeholder="Masa">
+            <input type="number" id="v6" placeholder="Volumen">
+            <button onclick="densidad()">Calcular</button>
+            <p id="r6"></p>
+        </div>
+
+        <div class="card">
+            <h3>7. Presión (P = F/A)</h3>
+            <input type="number" id="f7" placeholder="Fuerza">
+            <input type="number" id="a7" placeholder="Área">
+            <button onclick="presion()">Calcular</button>
+            <p id="r7"></p>
+        </div>
+
+        <div class="card">
+            <h3>8. Energía Cinética</h3>
+            <input type="number" id="m8" placeholder="Masa">
+            <input type="number" id="v8" placeholder="Velocidad">
+            <button onclick="energiaCinetica()">Calcular</button>
+            <p id="r8"></p>
+        </div>
+
+        <div class="card">
+            <h3>9. Energía Potencial</h3>
+            <input type="number" id="m9" placeholder="Masa">
+            <input type="number" id="h9" placeholder="Altura">
+            <button onclick="energiaPotencial()">Calcular</button>
+            <p id="r9"></p>
+        </div>
+
+        <div class="card">
+            <h3>10. Cantidad de Movimiento</h3>
+            <input type="number" id="m10" placeholder="Masa">
+            <input type="number" id="v10" placeholder="Velocidad">
+            <button onclick="movimiento()">Calcular</button>
+            <p id="r10"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
